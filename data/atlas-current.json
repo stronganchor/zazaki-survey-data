@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "https://zazacaogren.com/atlas/",
-  "source_content_sha256": "4ef690b2577b802512932ed48c9e3bf04b9f0851b242a28d90893e0c5807722c",
+  "source_content_sha256": "e41f2192792e79011383f9035861616d5ac56b9834069c1bc899aaec534b67b7",
   "concepts": [
     {
       "id": "ear",
@@ -533,6 +533,24 @@
       },
       "location_precision": "village-reference",
       "location_note": "Harita, köyün yaklaşık referans noktasını gösterir; mezranın kesin konumu değildir.",
+      "release_license": "CC0-1.0"
+    },
+    {
+      "id": "spk12",
+      "label": "Speaker 12",
+      "language": "Zazaki",
+      "language_iso639_3": "zza",
+      "sex": null,
+      "location": {
+        "village_tr": "Bozoba",
+        "village_zz": "Qelbîn",
+        "district_tr": "Dicle",
+        "district_zz": "Piran",
+        "province_tr": "Diyarbakır",
+        "province_zz": "Diyarbakır"
+      },
+      "location_precision": "village-reference",
+      "location_note": "Qelbîn yazımı geçicidir. Harita köyün yaklaşık konumunu gösterir.",
       "release_license": "CC0-1.0"
     }
   ],
@@ -15150,6 +15168,1550 @@
       "segment_distance_eligible": true,
       "lexical_family_comparison_allowed": true,
       "published_audio_sha256": "84c7b2e02af2f6158f1ca71c26cb74cc29f0d82d05489bcc79363e4a00742f24"
+    },
+    {
+      "id": "spk12:belly",
+      "speaker_id": "spk12",
+      "concept_id": "belly",
+      "version": 1,
+      "orthography": "pıze",
+      "ipa": "pɨzɛ",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "pıze",
+          "ipa": "pɨzɛ",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "pıze",
+          "full_form": "pıze",
+          "lexeme_id": "lex-87b022233ed8a4b62e1b"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "be7f312b6f1290f01b05652184f57f38a3748cb4b5e2ab6133b2c38ba55d2fd6"
+    },
+    {
+      "id": "spk12:bird",
+      "speaker_id": "spk12",
+      "concept_id": "bird",
+      "version": 1,
+      "orthography": "miçık",
+      "ipa": "mit͡ʃɪkʰ",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "miçık",
+          "ipa": "mit͡ʃɪkʰ",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "miçık",
+          "full_form": "miçık",
+          "lexeme_id": "lex-9735b4ec0373706094a1"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "f192e3e8f6496d25d644938836e65797b0423c42f5d1af981bc0560c9c701c0a"
+    },
+    {
+      "id": "spk12:black",
+      "speaker_id": "spk12",
+      "concept_id": "black",
+      "version": 1,
+      "orthography": "siya",
+      "ipa": "sija",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "siya",
+          "ipa": "sija",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "siya",
+          "full_form": "siya",
+          "lexeme_id": "lex-b3391c13275c99c81cac"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "7977cb0a60f0eef5a04cb75b5e78500efaad34f3ddc0fa1165927866c00736ec"
+    },
+    {
+      "id": "spk12:bone",
+      "speaker_id": "spk12",
+      "concept_id": "bone",
+      "version": 1,
+      "orthography": "kate",
+      "ipa": "kʰat̪ʰɛ",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "kate",
+          "ipa": "kʰat̪ʰɛ",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "kate",
+          "full_form": "kate",
+          "lexeme_id": "lex-38c2c2eff6579a95a657"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "96e0f8e94fa22f7548a11fbbe746ac4d64274d9b5c899ae88efcdf5aa5c51196"
+    },
+    {
+      "id": "spk12:cloud",
+      "speaker_id": "spk12",
+      "concept_id": "cloud",
+      "version": 1,
+      "orthography": "howr",
+      "ipa": "howɾ",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "howr",
+          "ipa": "howɾ",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "howr",
+          "full_form": "howr",
+          "lexeme_id": "lex-149cf115717487568060"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "bb08c30c213cfd308e3a2f609964abf6e8e155dc43e7314072d71438d10587d5"
+    },
+    {
+      "id": "spk12:dog",
+      "speaker_id": "spk12",
+      "concept_id": "dog",
+      "version": 1,
+      "orthography": "kwıtık",
+      "ipa": "kʷɨt̪ʰɪkʰ",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "kwıtık",
+          "ipa": "kʷɨt̪ʰɪkʰ",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "kwıtık",
+          "full_form": "kwıtık",
+          "lexeme_id": "lex-bee76a485ca27e297983"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "8cf8f6d5dafd26972bc4eba045b08f5be46ba4cb30264138c128144d9269de2c"
+    },
+    {
+      "id": "spk12:ear",
+      "speaker_id": "spk12",
+      "concept_id": "ear",
+      "version": 1,
+      "orthography": "goş",
+      "ipa": "goʃ",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "goş",
+          "ipa": "goʃ",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "goş",
+          "full_form": "goş",
+          "lexeme_id": "lex-149d69b6bc4097a7a1ca"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "e669429166c1671b3b5f06798d3e38179359ab47f446ef44c6909f9c74df1139"
+    },
+    {
+      "id": "spk12:egg",
+      "speaker_id": "spk12",
+      "concept_id": "egg",
+      "version": 1,
+      "orthography": "hak",
+      "ipa": "hakʰ",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "hak",
+          "ipa": "hakʰ",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "hak",
+          "full_form": "hak",
+          "lexeme_id": "lex-0d57be545e6f15e95e6f"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "185c7e0d7cb9c46b8b0e9e41d0f55893e801fd0eae40357fc0ed33bf2804ef23"
+    },
+    {
+      "id": "spk12:eye",
+      "speaker_id": "spk12",
+      "concept_id": "eye",
+      "version": 1,
+      "orthography": "çım",
+      "ipa": "t͡ʃɪm",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "çım",
+          "ipa": "t͡ʃɪm",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "çım",
+          "full_form": "çım",
+          "lexeme_id": "lex-b9a1dea159a05cc34095"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "f279b464f448e340bc112262f08703bee8c6425d7951e759f99d2b4aaebe60a2"
+    },
+    {
+      "id": "spk12:fire",
+      "speaker_id": "spk12",
+      "concept_id": "fire",
+      "version": 1,
+      "orthography": "adır",
+      "ipa": "aːd̪ɨɾ",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "adır",
+          "ipa": "aːd̪ɨɾ",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "adır",
+          "full_form": "adır",
+          "lexeme_id": "lex-2fbd9613d647186dfd86"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "c2e99d01406b8d40d6f277714dafe4e98ca17c268beb08e37f0356d64209d874"
+    },
+    {
+      "id": "spk12:fish",
+      "speaker_id": "spk12",
+      "concept_id": "fish",
+      "version": 1,
+      "orthography": "mase",
+      "ipa": "masɛ",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "mase",
+          "ipa": "masɛ",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "mase",
+          "full_form": "mase",
+          "lexeme_id": "lex-b05f013e000f8ffd94ef"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "d64d4f80bfb05e49e8c97b231dc0f44cce37f74a4e728ff5ddaefdacd4c2f015"
+    },
+    {
+      "id": "spk12:five",
+      "speaker_id": "spk12",
+      "concept_id": "five",
+      "version": 1,
+      "orthography": "ponj",
+      "ipa": "pʰonʒ̥",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "ponj",
+          "ipa": "pʰonʒ̥",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "ponj",
+          "full_form": "ponj",
+          "lexeme_id": "lex-dec4cb126f347bad38c2"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "dad19d7d3674134fdeab57270b89eb23909d253a80d1ea17b94de343f383b5e6"
+    },
+    {
+      "id": "spk12:fly-insect",
+      "speaker_id": "spk12",
+      "concept_id": "fly-insect",
+      "version": 1,
+      "orthography": "mêys",
+      "ipa": "mejs",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "mêys",
+          "ipa": "mejs",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "mêys",
+          "full_form": "mêys",
+          "lexeme_id": "lex-bef6327089c070ebe761"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "2863cb79b3e8f1a7e481ff21bc75d829fd431ded6ee7f18e5d735b9cd1f41c74"
+    },
+    {
+      "id": "spk12:foot",
+      "speaker_id": "spk12",
+      "concept_id": "foot",
+      "version": 1,
+      "orthography": "nıng",
+      "ipa": "nɪŋgᵊ",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "nıng",
+          "ipa": "nɪŋgᵊ",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "nıng",
+          "full_form": "nıng",
+          "lexeme_id": "lex-5eda5f4ecbfb113e3568"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "aa2a3d344e9e918b88a85b8714bde486738ecde2c7270272314362817752893f"
+    },
+    {
+      "id": "spk12:four",
+      "speaker_id": "spk12",
+      "concept_id": "four",
+      "version": 1,
+      "orthography": "çeer",
+      "ipa": "t͡ʃɛːɾ",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "çeer",
+          "ipa": "t͡ʃɛːɾ",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "çeer",
+          "full_form": "çeer",
+          "lexeme_id": "lex-4c3de68f7c4e977ec76d"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "df7f54246cb639da8fef89de94f3bf31c4ed6a0ec4af436bb44ec91e99366276"
+    },
+    {
+      "id": "spk12:green",
+      "speaker_id": "spk12",
+      "concept_id": "green",
+      "version": 1,
+      "orthography": "kuu",
+      "ipa": "kʰu.u",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "kuu",
+          "ipa": "kʰu.u",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "kuu",
+          "full_form": "kuu",
+          "lexeme_id": "lex-bfeac8cb64f10b0f421d"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "8e5424fb0922d3188844e68b1ef071b52722c8dd50830197c58e37081ad56356"
+    },
+    {
+      "id": "spk12:hair",
+      "speaker_id": "spk12",
+      "concept_id": "hair",
+      "version": 1,
+      "orthography": "gıjık",
+      "ipa": "ɟɨʒɪkʰ",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "gıjık",
+          "ipa": "ɟɨʒɪkʰ",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "gıjık",
+          "full_form": "gıjık",
+          "lexeme_id": "lex-adb6954be8b2b3e3b8ef"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "17cf9dac0be6ca0f7ff71ee957b7816df8b8bd023a8125249a2936b66a32352e"
+    },
+    {
+      "id": "spk12:hand",
+      "speaker_id": "spk12",
+      "concept_id": "hand",
+      "version": 1,
+      "orthography": "dest",
+      "ipa": "d̪ɛst̪ʰ",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "dest",
+          "ipa": "d̪ɛst̪ʰ",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "dest",
+          "full_form": "dest",
+          "lexeme_id": "lex-9d89695fdb8690991829"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "82bbe03cb20f42d78bb315ad69a6b94200fe14667e33d7345a1209452507e89e"
+    },
+    {
+      "id": "spk12:head",
+      "speaker_id": "spk12",
+      "concept_id": "head",
+      "version": 1,
+      "orthography": "sere",
+      "ipa": "sɛɾɛ",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "sere",
+          "ipa": "sɛɾɛ",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "sere",
+          "full_form": "sere",
+          "lexeme_id": "lex-dd02b0357a3c401a9e43"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "fc3c0305ed0fb0c7185b7166ca31c8b86acb1fe624a5953f9aaec917bfa98358"
+    },
+    {
+      "id": "spk12:leaf",
+      "speaker_id": "spk12",
+      "concept_id": "leaf",
+      "version": 1,
+      "orthography": "per",
+      "ipa": "pʰɛɾ",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "per",
+          "ipa": "pʰɛɾ",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "per",
+          "full_form": "per",
+          "lexeme_id": "lex-657ebf048085b67e469f"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "766ed631d7377588c3f77bf46dcd0e26e3c068cf72ac0ddbd88dcc89fb153ca9"
+    },
+    {
+      "id": "spk12:moon",
+      "speaker_id": "spk12",
+      "concept_id": "moon",
+      "version": 1,
+      "orthography": "aşmı",
+      "ipa": "aʃmɪ̆",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "aşmı",
+          "ipa": "aʃmɪ̆",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "aşmı",
+          "full_form": "aşmı",
+          "lexeme_id": "lex-fb177a9863b39c76ac06"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "528e12a86392b05f3aab8235f34166fc6ab930eab38151d066d2200468cb2c13"
+    },
+    {
+      "id": "spk12:mountain",
+      "speaker_id": "spk12",
+      "concept_id": "mountain",
+      "version": 1,
+      "orthography": "kow",
+      "ipa": "kʰow",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "kow",
+          "ipa": "kʰow",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "kow",
+          "full_form": "kow",
+          "lexeme_id": "lex-849941692e15771cab81"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "84ceebc22cf27b1eb7c0ff0d040cffc1f3dd82938b4039d32cab89ac4952b5c7"
+    },
+    {
+      "id": "spk12:mouth",
+      "speaker_id": "spk12",
+      "concept_id": "mouth",
+      "version": 1,
+      "orthography": "fek",
+      "ipa": "fɛkʰ",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "fek",
+          "ipa": "fɛkʰ",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "fek",
+          "full_form": "fek",
+          "lexeme_id": "lex-8afb6b30c26b8b8bb07c"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "732655a2933791d0059534c7bd37b46f2f8bed72f1747cde49c16ff3917f7dc3"
+    },
+    {
+      "id": "spk12:neck",
+      "speaker_id": "spk12",
+      "concept_id": "neck",
+      "version": 1,
+      "orthography": "mıl",
+      "ipa": "mɪʎ",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "mıl",
+          "ipa": "mɪʎ",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "mıl",
+          "full_form": "mıl",
+          "lexeme_id": "lex-a758cdcd4073597e80ff"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "0aabf3268abe5c2979de3f49a83b8865d082020a21eff16a32688602038cde15"
+    },
+    {
+      "id": "spk12:nose",
+      "speaker_id": "spk12",
+      "concept_id": "nose",
+      "version": 1,
+      "orthography": "pırnık",
+      "ipa": "pʰɨɾnɪkʰ",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "pırnık",
+          "ipa": "pʰɨɾnɪkʰ",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "pırnık",
+          "full_form": "pırnık",
+          "lexeme_id": "lex-57afd6af0637ab095402"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "227e1993f90a79215919b83ad53b2be5de1a13e8255f0ed01a422ef1f0aefe28"
+    },
+    {
+      "id": "spk12:one",
+      "speaker_id": "spk12",
+      "concept_id": "one",
+      "version": 1,
+      "orthography": "yow",
+      "ipa": "jow",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "yow",
+          "ipa": "jow",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "yow",
+          "full_form": "yow",
+          "lexeme_id": "lex-11f26f44d07c61a2cefa"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "f923bd56763731a48324356228df4076cc511b50ae891e795d5325c46f325528"
+    },
+    {
+      "id": "spk12:red",
+      "speaker_id": "spk12",
+      "concept_id": "red",
+      "version": 1,
+      "orthography": "sür",
+      "ipa": "sʉɾ",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "sür",
+          "ipa": "sʉɾ",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "sür",
+          "full_form": "sür",
+          "lexeme_id": "lex-4a90995cb3145e2ac086"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "a476135e1846fa81ca25697ed013c69debec4c15fa715cb4dc3269245b7b4266"
+    },
+    {
+      "id": "spk12:snake",
+      "speaker_id": "spk12",
+      "concept_id": "snake",
+      "version": 1,
+      "orthography": "mar",
+      "ipa": "maɾ",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "mar",
+          "ipa": "maɾ",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "mar",
+          "full_form": "mar",
+          "lexeme_id": "lex-289cd997ac67b4bb084f"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "aaa54fba5d008d0d20473a4a5fd33d816076e20c4442143ebfd2b28621b921ad"
+    },
+    {
+      "id": "spk12:snow",
+      "speaker_id": "spk12",
+      "concept_id": "snow",
+      "version": 1,
+      "orthography": "vowr",
+      "ipa": "vowɾ",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "vowr",
+          "ipa": "vowɾ",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "vowr",
+          "full_form": "vowr",
+          "lexeme_id": "lex-d1b4f2b0b5057c790ab4"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "69115cce285d0a13de5a03207b2238966f6258fa092a19119c5798ffa699183c"
+    },
+    {
+      "id": "spk12:stone",
+      "speaker_id": "spk12",
+      "concept_id": "stone",
+      "version": 1,
+      "orthography": "kera",
+      "ipa": "kʰɛɾa",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "kera",
+          "ipa": "kʰɛɾa",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "kera",
+          "full_form": "kera",
+          "lexeme_id": "lex-5fa5f388615bfdf36796"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "d88a52633634dc986d5babf47aed82f78f73e22eb94f99341924b14c4468b43c"
+    },
+    {
+      "id": "spk12:sun",
+      "speaker_id": "spk12",
+      "concept_id": "sun",
+      "version": 1,
+      "orthography": "cinc",
+      "ipa": "d͡ʒind͡ʒ",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "cinc",
+          "ipa": "d͡ʒind͡ʒ",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "cinc",
+          "full_form": "cinc",
+          "lexeme_id": "lex-052cb3f92056db46828b"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "bc2b641f58e9f485ea1f33ea03a3cb9109572f635ce2e104604df821334b2ab2"
+    },
+    {
+      "id": "spk12:three",
+      "speaker_id": "spk12",
+      "concept_id": "three",
+      "version": 1,
+      "orthography": "hirı",
+      "ipa": "hiɾɪ",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "hirı",
+          "ipa": "hiɾɪ",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "hirı",
+          "full_form": "hirı",
+          "lexeme_id": "lex-644ca8fbc1eefc1dac7a"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "5ca843817c3905a4a4c966168e8c2422e1ab866fc6d7ec8b3de76a8f6d8332ff"
+    },
+    {
+      "id": "spk12:to-eat",
+      "speaker_id": "spk12",
+      "concept_id": "to-eat",
+      "version": 1,
+      "orthography": "no wenu",
+      "ipa": "no wɛnʊ̆",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "no wenu",
+          "ipa": "no wɛnʊ̆",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "wen",
+          "full_form": "wenu",
+          "lexeme_id": "lex-74ee00acdd926380044c"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "b402aa807ffb203037c40e41ebe36c9e05d8626dffb2e8f62562a13adb389f43"
+    },
+    {
+      "id": "spk12:to-fly",
+      "speaker_id": "spk12",
+      "concept_id": "to-fly",
+      "version": 1,
+      "orthography": "miçık fırena",
+      "ipa": "mit͡ʃɪkʰ fɨ̆ɾɛna",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "miçık fırena",
+          "ipa": "mit͡ʃɪkʰ fɨ̆ɾɛna",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "fırena",
+          "full_form": "fırena",
+          "lexeme_id": "lex-35fba3285e2164784c18"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "a24d0b74ccfb4bca31edd22a704350bf1a031fe5d3d11f1c57ac62787517d989"
+    },
+    {
+      "id": "spk12:to-lie-down",
+      "speaker_id": "spk12",
+      "concept_id": "to-lie-down",
+      "version": 1,
+      "orthography": "mêrdek xu dyer kyedu",
+      "ipa": "meɾd̪ɛkʰ xu d̪jɛɾ cjɛd̪ʊ̆",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "mêrdek xu dyer kyedu",
+          "ipa": "meɾd̪ɛkʰ xu d̪jɛɾ cjɛd̪ʊ̆",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "xu dyer kyed",
+          "full_form": "xu dyer kyedu",
+          "lexeme_id": "lex-b9a9ed1c853b8d7b64de"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "bcf68ba719e455acd19d5cc5a33e29d7716a75755cb79f346365607ba477f4f6"
+    },
+    {
+      "id": "spk12:to-read",
+      "speaker_id": "spk12",
+      "concept_id": "to-read",
+      "version": 1,
+      "orthography": "pırtuk wunenu",
+      "ipa": "pʰɨɾt̪ukʰ wunɛnʊ̆",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "pırtuk wunenu",
+          "ipa": "pʰɨɾt̪ukʰ wunɛnʊ̆",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "wunen",
+          "full_form": "wunenu",
+          "lexeme_id": "lex-6ee895ee52bd16e99ffc"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "18d0b8ed283a4c80b19f3e88dc821a5e322503c5cfe387b62df63d40237057a8"
+    },
+    {
+      "id": "spk12:to-say-talk",
+      "speaker_id": "spk12",
+      "concept_id": "to-say-talk",
+      "version": 1,
+      "orthography": "mêrdek qal kenu",
+      "ipa": "meɾd̪ɛkʰ qʰal kɛnʊ̈̆",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "mêrdek qal kenu",
+          "ipa": "meɾd̪ɛkʰ qʰal kɛnʊ̈̆",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "qal ken",
+          "full_form": "qal kenu",
+          "lexeme_id": "lex-5f2ec6f5e73b04d5776d"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "5ac67b875d22f6313995e53dacbd1e70c1f84040611f7678ef5e7301ff03c6db"
+    },
+    {
+      "id": "spk12:to-sit",
+      "speaker_id": "spk12",
+      "concept_id": "to-sit",
+      "version": 1,
+      "orthography": "mêrdek ronıştu",
+      "ipa": "meɾd̪ɛkʰ ɾonɪʃt̪ʰʊ̆",
+      "eligibility": "excluded",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "mêrdek ronıştu",
+          "ipa": "meɾd̪ɛkʰ ɾonɪʃt̪ʰʊ̆",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "ronışt",
+          "full_form": "ronıştu",
+          "lexeme_id": "lex-f761754996bab1c3e0a5"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": false,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "ed80fd03f5451bf3791c2e1fec286339736c4d1a1de33d204c3266df5f4b6d32"
+    },
+    {
+      "id": "spk12:to-sleep",
+      "speaker_id": "spk12",
+      "concept_id": "to-sleep",
+      "version": 1,
+      "orthography": "kuşta kwenu",
+      "ipa": "kʊʃt̪a kʷɛnʊ̆",
+      "eligibility": "excluded",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "kuşta kwenu",
+          "ipa": "kʊʃt̪a kʷɛnʊ̆",
+          "audio_scope": "response",
+          "certainty": "provisional"
+        }
+      ],
+      "forms": [],
+      "alternate_forms": [],
+      "segment_distance_eligible": false,
+      "lexical_family_comparison_allowed": false,
+      "published_audio_sha256": "4b9f03ff93cc75a4a1423b2bab65a4d9d1cc4b910935553c6b4d4582152f6284"
+    },
+    {
+      "id": "spk12:to-swim",
+      "speaker_id": "spk12",
+      "concept_id": "to-swim",
+      "version": 1,
+      "orthography": "asnaw kenu",
+      "ipa": "asnaw kɛnʊ̆",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "asnaw kenu",
+          "ipa": "asnaw kɛnʊ̆",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "asnaw ken",
+          "full_form": "asnaw kenu",
+          "lexeme_id": "lex-87fd2658eca51ad59ac9"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "e9dbb909a2f9186d40ed3267812cbf64579b14a960eda409ea23db6b13e894d8"
+    },
+    {
+      "id": "spk12:to-walk",
+      "speaker_id": "spk12",
+      "concept_id": "to-walk",
+      "version": 1,
+      "orthography": "mêrdek pay şonu",
+      "ipa": "meɾd̪ɛkʰ paj ʃonʊ̈̆",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "mêrdek pay şonu",
+          "ipa": "meɾd̪ɛkʰ paj ʃonʊ̈̆",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "pay şon",
+          "full_form": "pay şonu",
+          "lexeme_id": "lex-925f3bc3702b083b9a5f"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "c8d6fba4defdcbda9f215f4e20890c0822cc820ec149d3d551c078755c4aa41a"
+    },
+    {
+      "id": "spk12:to-write",
+      "speaker_id": "spk12",
+      "concept_id": "to-write",
+      "version": 1,
+      "orthography": "yazi nısenu",
+      "ipa": "jazi nɪsɛnʊ̆",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "yazi nısenu",
+          "ipa": "jazi nɪsɛnʊ̆",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "nısen",
+          "full_form": "nısenu",
+          "lexeme_id": "lex-a2d7d6a339b601d1219a"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "dd2d9168581c3ce3f215f540a67b10aed383faea732f5e2bb874005fc445b66c"
+    },
+    {
+      "id": "spk12:tongue",
+      "speaker_id": "spk12",
+      "concept_id": "tongue",
+      "version": 1,
+      "orthography": "zon",
+      "ipa": "zo᷈n",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "zon",
+          "ipa": "zo᷈n",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "zon",
+          "full_form": "zon",
+          "lexeme_id": "lex-cdda9099e6d691d69bb3"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "514bdeef8347601cc9dc57d1bdf3ee57708018f3410929116e89e0d03a964618"
+    },
+    {
+      "id": "spk12:tooth",
+      "speaker_id": "spk12",
+      "concept_id": "tooth",
+      "version": 1,
+      "orthography": "dındon",
+      "ipa": "d̪ɨnd̪o᷈ŋ",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "dındon",
+          "ipa": "d̪ɨnd̪o᷈ŋ",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "dındon",
+          "full_form": "dındon",
+          "lexeme_id": "lex-ff7c47975b6fe5b59043"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "fe14cad6d714dbca2f4d84c5890c6d6854c72327db7893aec1cb1adf4916a876"
+    },
+    {
+      "id": "spk12:tree",
+      "speaker_id": "spk12",
+      "concept_id": "tree",
+      "version": 1,
+      "orthography": "dar",
+      "ipa": "d̪aɾ",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "dar",
+          "ipa": "d̪aɾ",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "dar",
+          "full_form": "dar",
+          "lexeme_id": "lex-8f6091814ec7487eae96"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "9bf144fee40a337ea8d63ce42f568f7d968a1bb8606539ae9b557d0220490b73"
+    },
+    {
+      "id": "spk12:two",
+      "speaker_id": "spk12",
+      "concept_id": "two",
+      "version": 1,
+      "orthography": "dı",
+      "ipa": "d̪ɪ",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "dı",
+          "ipa": "d̪ɪ",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "dı",
+          "full_form": "dı",
+          "lexeme_id": "lex-f2ea77973dea0398deb3"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "429a7256f8e6d1dce4505bbd3f71d155bea88a17be78e3717b0251dfa7598af5"
+    },
+    {
+      "id": "spk12:walnut",
+      "speaker_id": "spk12",
+      "concept_id": "walnut",
+      "version": 1,
+      "orthography": "goz",
+      "ipa": "goz",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "goz",
+          "ipa": "goz",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "goz",
+          "full_form": "goz",
+          "lexeme_id": "lex-c9b49586cd3d78e9edf3"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "2e30287a0617c86477a99284b96cc7b63088ce0efdcfd8723330a336e5510512"
+    },
+    {
+      "id": "spk12:water",
+      "speaker_id": "spk12",
+      "concept_id": "water",
+      "version": 1,
+      "orthography": "awkw",
+      "ipa": "awkʷʰ",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "awkw",
+          "ipa": "awkʷʰ",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "awkw",
+          "full_form": "awkw",
+          "lexeme_id": "lex-96aa12d22585b413049e"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "80018b6b8133a01b6a2e5ee696c6de01289d7d7565722ea337754a6a214a818f"
+    },
+    {
+      "id": "spk12:white",
+      "speaker_id": "spk12",
+      "concept_id": "white",
+      "version": 1,
+      "orthography": "sıpi",
+      "ipa": "sɪpʰi",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "sıpi",
+          "ipa": "sɪpʰi",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "sıpi",
+          "full_form": "sıpi",
+          "lexeme_id": "lex-35874226058ad5a04e9d"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "4b55cffc7505247945315ece4ee9a9a68f565f0ed90d70fb8f17f6489c9a78b7"
+    },
+    {
+      "id": "spk12:yellow",
+      "speaker_id": "spk12",
+      "concept_id": "yellow",
+      "version": 1,
+      "orthography": "zyerd",
+      "ipa": "zjɛɾd̪",
+      "eligibility": "core",
+      "user_reviewed": true,
+      "visible": true,
+      "display_forms": [
+        {
+          "role": "primary",
+          "orthography": "zyerd",
+          "ipa": "zjɛɾd̪",
+          "audio_scope": "response",
+          "certainty": "reviewed"
+        }
+      ],
+      "forms": [
+        {
+          "form": "zyerd",
+          "full_form": "zyerd",
+          "lexeme_id": "lex-023cbe0072b826343be2"
+        }
+      ],
+      "alternate_forms": [],
+      "segment_distance_eligible": true,
+      "lexical_family_comparison_allowed": true,
+      "published_audio_sha256": "4cf0f41a785fd514d53b9db6895904bdd2790542104e4876b05c9aaaad052a3c"
     }
   ]
 }

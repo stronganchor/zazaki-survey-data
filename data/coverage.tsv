@@ -569,3 +569,60 @@ spk11:water	spk11	water	True	available	True	aw		provisional	True
 spk11:white	spk11	white	True	available	True	sıpe		core	True
 spk11:worm	spk11	worm	False	not_elicited	False			missing	False
 spk11:yellow	spk11	yellow	True	available	True	zerd		core	True
+spk12:belly	spk12	belly	True	available	True	pıze	pɨzɛ	core	True
+spk12:bird	spk12	bird	True	available	True	miçık	mit͡ʃɪkʰ	core	True
+spk12:black	spk12	black	True	available	True	siya	sija	core	True
+spk12:bone	spk12	bone	True	available	True	kate	kʰat̪ʰɛ	core	True
+spk12:bread-from-eating	spk12	bread-from-eating	False	not_elicited	False			missing	False
+spk12:cloud	spk12	cloud	True	available	True	howr	howɾ	core	True
+spk12:dog	spk12	dog	True	available	True	kwıtık	kʷɨt̪ʰɪkʰ	core	True
+spk12:ear	spk12	ear	True	available	True	goş	goʃ	core	True
+spk12:egg	spk12	egg	True	available	True	hak	hakʰ	core	True
+spk12:eye	spk12	eye	True	available	True	çım	t͡ʃɪm	core	True
+spk12:feather	spk12	feather	False	not_elicited	False			missing	False
+spk12:fire	spk12	fire	True	available	True	adır	aːd̪ɨɾ	core	True
+spk12:fish	spk12	fish	True	available	True	mase	masɛ	core	True
+spk12:five	spk12	five	True	available	True	ponj	pʰonʒ̥	core	True
+spk12:fly-insect	spk12	fly-insect	True	available	True	mêys	mejs	core	True
+spk12:foot	spk12	foot	True	available	True	nıng	nɪŋgᵊ	core	True
+spk12:four	spk12	four	True	available	True	çeer	t͡ʃɛːɾ	core	True
+spk12:green	spk12	green	True	available	True	kuu	kʰu.u	core	True
+spk12:hair	spk12	hair	True	available	True	gıjık	ɟɨʒɪkʰ	core	True
+spk12:hand	spk12	hand	True	available	True	dest	d̪ɛst̪ʰ	core	True
+spk12:head	spk12	head	True	available	True	sere	sɛɾɛ	core	True
+spk12:knee	spk12	knee	False	not_elicited	False			missing	False
+spk12:leaf	spk12	leaf	True	available	True	per	pʰɛɾ	core	True
+spk12:moon	spk12	moon	True	available	True	aşmı	aʃmɪ̆	core	True
+spk12:mountain	spk12	mountain	True	available	True	kow	kʰow	core	True
+spk12:mouth	spk12	mouth	True	available	True	fek	fɛkʰ	core	True
+spk12:neck	spk12	neck	True	available	True	mıl	mɪʎ	core	True
+spk12:nose	spk12	nose	True	available	True	pırnık	pʰɨɾnɪkʰ	core	True
+spk12:one	spk12	one	True	available	True	yow	jow	core	True
+spk12:red	spk12	red	True	available	True	sür	sʉɾ	core	True
+spk12:snake	spk12	snake	True	available	True	mar	maɾ	core	True
+spk12:snow	spk12	snow	True	available	True	vowr	vowɾ	core	True
+spk12:stone	spk12	stone	True	available	True	kera	kʰɛɾa	core	True
+spk12:sun	spk12	sun	True	available	True	cinc	d͡ʒind͡ʒ	core	True
+spk12:three	spk12	three	True	available	True	hirı	hiɾɪ	core	True
+spk12:to-drink	spk12	to-drink	False	not_elicited	False			missing	False
+spk12:to-eat	spk12	to-eat	True	available	True	no wenu	no wɛnʊ̆	core	True
+spk12:to-fly	spk12	to-fly	True	available	True	miçık fırena	mit͡ʃɪkʰ fɨ̆ɾɛna	core	True
+spk12:to-hear	spk12	to-hear	False	not_elicited	False			missing	False
+spk12:to-lie-down	spk12	to-lie-down	True	available	True	mêrdek xu dyer kyedu	meɾd̪ɛkʰ xu d̪jɛɾ cjɛd̪ʊ̆	core	True
+spk12:to-listen	spk12	to-listen	False	not_elicited	False			missing	False
+spk12:to-read	spk12	to-read	True	available	True	pırtuk wunenu	pʰɨɾt̪ukʰ wunɛnʊ̆	core	True
+spk12:to-say-talk	spk12	to-say-talk	True	available	True	mêrdek qal kenu	meɾd̪ɛkʰ qʰal kɛnʊ̈̆	core	True
+spk12:to-sit	spk12	to-sit	True	available	True	mêrdek ronıştu	meɾd̪ɛkʰ ɾonɪʃt̪ʰʊ̆	excluded	True
+spk12:to-sleep	spk12	to-sleep	True	available	True	kuşta kwenu	kʊʃt̪a kʷɛnʊ̆	excluded	True
+spk12:to-swim	spk12	to-swim	True	available	True	asnaw kenu	asnaw kɛnʊ̆	core	True
+spk12:to-walk	spk12	to-walk	True	available	True	mêrdek pay şonu	meɾd̪ɛkʰ paj ʃonʊ̈̆	core	True
+spk12:to-write	spk12	to-write	True	available	True	yazi nısenu	jazi nɪsɛnʊ̆	core	True
+spk12:tongue	spk12	tongue	True	available	True	zon	zo᷈n	core	True
+spk12:tooth	spk12	tooth	True	available	True	dındon	d̪ɨnd̪o᷈ŋ	core	True
+spk12:tree	spk12	tree	True	available	True	dar	d̪aɾ	core	True
+spk12:two	spk12	two	True	available	True	dı	d̪ɪ	core	True
+spk12:walnut	spk12	walnut	True	available	True	goz	goz	core	True
+spk12:water	spk12	water	True	available	True	awkw	awkʷʰ	core	True
+spk12:white	spk12	white	True	available	True	sıpi	sɪpʰi	core	True
+spk12:worm	spk12	worm	False	not_elicited	False			missing	False
+spk12:yellow	spk12	yellow	True	available	True	zyerd	zjɛɾd̪	core	True

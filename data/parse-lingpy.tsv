@@ -459,3 +459,53 @@ ID	CONCEPT	DOCULECT	IPA	FORM	AUDIO	ROLE	CERTAINTY	COGID	TOKENS	BORROWING
 458	water	spk11		aw	audio/spk11/spk11-r034.wav	primary	reviewed			
 459	white	spk11		sıpe	audio/spk11/spk11-r035.wav	primary	reviewed			
 460	yellow	spk11		zerd	audio/spk11/spk11-r036.wav	primary	reviewed			
+461	belly	spk12	pɨzɛ	pıze	audio/spk12/spk12-r001.wav	primary	reviewed			
+462	bird	spk12	mit͡ʃɪkʰ	miçık	audio/spk12/spk12-r002.wav	primary	reviewed			
+463	black	spk12	sija	siya	audio/spk12/spk12-r003.wav	primary	reviewed			
+464	bone	spk12	kʰat̪ʰɛ	kate	audio/spk12/spk12-r004.wav	primary	reviewed			
+465	cloud	spk12	howɾ	howr	audio/spk12/spk12-r005.wav	primary	reviewed			
+466	dog	spk12	kʷɨt̪ʰɪkʰ	kwıtık	audio/spk12/spk12-r006.wav	primary	reviewed			
+467	ear	spk12	goʃ	goş	audio/spk12/spk12-r007.wav	primary	reviewed			
+468	egg	spk12	hakʰ	hak	audio/spk12/spk12-r008.wav	primary	reviewed			
+469	eye	spk12	t͡ʃɪm	çım	audio/spk12/spk12-r009.wav	primary	reviewed			
+470	fire	spk12	aːd̪ɨɾ	adır	audio/spk12/spk12-r010.wav	primary	reviewed			
+471	fish	spk12	masɛ	mase	audio/spk12/spk12-r011.wav	primary	reviewed			
+472	five	spk12	pʰonʒ̥	ponj	audio/spk12/spk12-r012.wav	primary	reviewed			
+473	fly-insect	spk12	mejs	mêys	audio/spk12/spk12-r013.wav	primary	reviewed			
+474	foot	spk12	nɪŋgᵊ	nıng	audio/spk12/spk12-r014.wav	primary	reviewed			
+475	four	spk12	t͡ʃɛːɾ	çeer	audio/spk12/spk12-r015.wav	primary	reviewed			
+476	green	spk12	kʰu.u	kuu	audio/spk12/spk12-r016.wav	primary	reviewed			
+477	hair	spk12	ɟɨʒɪkʰ	gıjık	audio/spk12/spk12-r017.wav	primary	reviewed			
+478	hand	spk12	d̪ɛst̪ʰ	dest	audio/spk12/spk12-r018.wav	primary	reviewed			
+479	head	spk12	sɛɾɛ	sere	audio/spk12/spk12-r019.wav	primary	reviewed			
+480	leaf	spk12	pʰɛɾ	per	audio/spk12/spk12-r020.wav	primary	reviewed			
+481	moon	spk12	aʃmɪ̆	aşmı	audio/spk12/spk12-r021.wav	primary	reviewed			
+482	mountain	spk12	kʰow	kow	audio/spk12/spk12-r022.wav	primary	reviewed			
+483	mouth	spk12	fɛkʰ	fek	audio/spk12/spk12-r023.wav	primary	reviewed			
+484	neck	spk12	mɪʎ	mıl	audio/spk12/spk12-r024.wav	primary	reviewed			
+485	nose	spk12	pʰɨɾnɪkʰ	pırnık	audio/spk12/spk12-r025.wav	primary	reviewed			
+486	one	spk12	jow	yow	audio/spk12/spk12-r026.wav	primary	reviewed			
+487	red	spk12	sʉɾ	sür	audio/spk12/spk12-r027.wav	primary	reviewed			
+488	snake	spk12	maɾ	mar	audio/spk12/spk12-r028.wav	primary	reviewed			
+489	snow	spk12	vowɾ	vowr	audio/spk12/spk12-r029.wav	primary	reviewed			
+490	stone	spk12	kʰɛɾa	kera	audio/spk12/spk12-r030.wav	primary	reviewed			
+491	sun	spk12	d͡ʒind͡ʒ	cinc	audio/spk12/spk12-r031.wav	primary	reviewed			
+492	three	spk12	hiɾɪ	hirı	audio/spk12/spk12-r032.wav	primary	reviewed			
+493	to-eat	spk12	no wɛnʊ̆	no wenu	audio/spk12/spk12-r033.wav	primary	reviewed			
+494	to-fly	spk12	mit͡ʃɪkʰ fɨ̆ɾɛna	miçık fırena	audio/spk12/spk12-r034.wav	primary	reviewed			
+495	to-lie-down	spk12	meɾd̪ɛkʰ xu d̪jɛɾ cjɛd̪ʊ̆	mêrdek xu dyer kyedu	audio/spk12/spk12-r035.wav	primary	reviewed			
+496	to-read	spk12	pʰɨɾt̪ukʰ wunɛnʊ̆	pırtuk wunenu	audio/spk12/spk12-r036.wav	primary	reviewed			
+497	to-say-talk	spk12	meɾd̪ɛkʰ qʰal kɛnʊ̈̆	mêrdek qal kenu	audio/spk12/spk12-r037.wav	primary	reviewed			
+498	to-sit	spk12	meɾd̪ɛkʰ ɾonɪʃt̪ʰʊ̆	mêrdek ronıştu	audio/spk12/spk12-r038.wav	primary	reviewed			
+499	to-sleep	spk12	kʊʃt̪a kʷɛnʊ̆	kuşta kwenu	audio/spk12/spk12-r039.wav	primary	provisional			
+500	to-swim	spk12	asnaw kɛnʊ̆	asnaw kenu	audio/spk12/spk12-r040.wav	primary	reviewed			
+501	to-walk	spk12	meɾd̪ɛkʰ paj ʃonʊ̈̆	mêrdek pay şonu	audio/spk12/spk12-r041.wav	primary	reviewed			
+502	to-write	spk12	jazi nɪsɛnʊ̆	yazi nısenu	audio/spk12/spk12-r042.wav	primary	reviewed			
+503	tongue	spk12	zo᷈n	zon	audio/spk12/spk12-r043.wav	primary	reviewed			
+504	tooth	spk12	d̪ɨnd̪o᷈ŋ	dındon	audio/spk12/spk12-r044.wav	primary	reviewed			
+505	tree	spk12	d̪aɾ	dar	audio/spk12/spk12-r045.wav	primary	reviewed			
+506	two	spk12	d̪ɪ	dı	audio/spk12/spk12-r046.wav	primary	reviewed			
+507	walnut	spk12	goz	goz	audio/spk12/spk12-r047.wav	primary	reviewed			
+508	water	spk12	awkʷʰ	awkw	audio/spk12/spk12-r048.wav	primary	reviewed			
+509	white	spk12	sɪpʰi	sıpi	audio/spk12/spk12-r049.wav	primary	reviewed			
+510	yellow	spk12	zjɛɾd̪	zyerd	audio/spk12/spk12-r050.wav	primary	reviewed			

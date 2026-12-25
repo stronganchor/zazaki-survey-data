@@ -1,15 +1,15 @@
 {
-  "release_date": "2026-10-30",
+  "release_date": "2026-12-25",
   "license": "CC0-1.0",
-  "speakers": 10,
+  "speakers": 11,
   "current_survey_concepts": 50,
   "historical_concept_registry": 57,
-  "unique_recording_clips": 471,
-  "audio_duration_seconds": 511.4201875,
-  "audio_bytes": 16386170,
-  "curated_form_rows": 460,
-  "annotation_rows": 478,
-  "speaker_concept_slots": 570,
+  "unique_recording_clips": 521,
+  "audio_duration_seconds": 560.1951875,
+  "audio_bytes": 17949170,
+  "curated_form_rows": 510,
+  "annotation_rows": 528,
+  "speaker_concept_slots": 627,
   "additional_approved_utterances": 6,
   "additional_historical_recoveries": 2,
   "explicit_withheld_slots": 18,
@@ -24,7 +24,8 @@
     "spk07": 50,
     "spk09": 46,
     "spk10": 37,
-    "spk11": 40
+    "spk11": 40,
+    "spk12": 50
   },
   "raw_questionnaires_included": false,
   "full_session_recordings_included": false,
@@ -41,9 +42,10 @@
     49,
     46,
     37,
-    40
+    40,
+    50
   ],
   "superseded_publication_clips": 25,
-  "current_selected_unique_clips": 416,
-  "website_source_content_sha256": "4ef690b2577b802512932ed48c9e3bf04b9f0851b242a28d90893e0c5807722c"
+  "current_selected_unique_clips": 466,
+  "website_source_content_sha256": "e41f2192792e79011383f9035861616d5ac56b9834069c1bc899aaec534b67b7"
 }
